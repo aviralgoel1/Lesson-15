@@ -1,0 +1,10 @@
+list_1=[]
+list_2=[1,2,3,4,5]
+list_3=[1,2,3]*3
+list_4=[9,8,7,6,5]
+list_5=list_4[::-1]
+print(list_1)
+print(list_2)
+print(list_3)
+print(list_4)
+print(list_5)
